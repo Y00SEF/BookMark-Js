@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+  <!-- Head Tags Section -->
+  <head>
+    <!-- Meta Tags -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Name Of Website -->
+    <title>Bookmark</title>
+
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Righteous&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400;1,700&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- WebSite Icon -->
+    <link rel="shortcut icon" href="./images/5801789.png" />
+    <!-- Font Awsome -->
+
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./css/normlize.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Files -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <!-- our css file -->
+    <link rel="stylesheet" href="./css/index.css" />
+  </head>
+
+  <body>
+    <!-- Head Section -->
+    <header>
+      <div class="container">
+        <h1 class="hh mt-5 mx-auto position-relative">
+          Bookmarker
+          <div class="back position-absolute bottom-0"></div>
+        </h1>
+        <div
+          class="search-section mt-5 mb-5 border-bottom border-top pt-3 pb-5 border-black"
+        >
+          <div class="container">
+            <p class="mx-auto fs-4 liner">
+              <i class="fa-solid fa-bookmark"></i> Bookmark your favorite sites
+              <i class="fa-solid fa-bookmark"></i>
+            </p>
+            <div class="inputs">
+              <div class="first-input">
+                <label for="sitename " class="ms-1">
+                  <i class="fa-solid fa-book"></i> Site Name</label
+                >
+                <input
+                  type="text"
+                  class="form-control mt-2"
+                  name=""
+                  id="sitename"
+                  placeholder="Bookmark Name"
+                />
+              </div>
+              <div class="sec-input mt-5">
+                <label for="siteurl " class="ms-1">
+                  <i class="fa-solid fa-link"></i> Site Name</label
+                >
+                <input
+                  type="url"
+                  class="form-control mt-2"
+                  name=""
+                  id="siteurl"
+                  placeholder="Website URL"
+                  required
+                />
+                <p id="errorMsg"></p>
+              </div>
+
+              <div class="mx-auto bott">
+                <button
+                  onclick="addInfo()"
+                  type="submit"
+                  class="btn btn-danger mx-auto ps-5 pe-5 mt-3"
+                >
+                  Submit
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Inputs Section -->
+      <div class="container" id="table">
+        <!-- <table class="mx-auto bg-white w-100 ">
+        <thead class="text-center">
+          <th>Index</th>
+          <th>Website Name</th>
+          <th>Visit</th>
+          <th>Delete</th>
+        </thead>
+        <tbody class="text-center">
+    <tr>
+      <th>1</th>
+      <td>Google</td>
+      <td><a class="btn btn-success" href="">Visit</a></td>
+      <td><a class="btn btn-danger" href="">Delete</a></td>
+    </tr>
+      </table> -->
+      </div>
+      <!-- Dialog Modal -->
+
+      <div
+        id="dialog"
+        class="d-none position-fixed top-50 w-50 h-50 start-50 translate-middle bg-white p-3 text-center dialog"
+      >
+        <div class="bg-white">
+          <div class="d-flex gap-2 mb-2">
+            <div class="red rounded-circle"></div>
+            <div class="yellow rounded-circle"></div>
+            <div class="blue rounded-circle"></div>
+          </div>
+          <h3 class="fw-bold">
+            Site Name or Url is not valid, Please follow the rules below :
+          </h3>
+
+          <div class="">
+            <p>
+              <i class="fa-regular fa-circle-right text-danger"></i> Site name
+              must contain at least 3 characters
+            </p>
+            <p>
+              <i class="fa-regular fa-circle-right text-danger"></i> Site URL
+              must be a valid one
+            </p>
+          </div>
+        </div>
+        <button id="close" onclick="closeModal()" class="btn btn-warning">
+          Close
+        </button>
+      </div>
+    </main>
+    <!-- BootStrap File js -->
+    <script src="./js/bootstrap.bundle.js"></script>
+
+    <!-- Our Js File -->
+    <script src="./js/js.js"></script>
+  </body>
+</html>
